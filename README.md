@@ -75,16 +75,28 @@ website/
 
 ## Deploy
 
-Nothing is published yet. Any static host works. All links are relative, so the site also works from a sub-folder (for example a GitHub Pages project site).
+**Live:** https://nattyc.github.io/coleman-christmas-cookies/
 
-- **Netlify Drop** (easiest): run `npm run build`, then drag the `dist/` folder onto https://app.netlify.com/drop.
-- **Cloudflare Pages / Netlify with git:**
+The site is public to anyone with the link. The source, including the photos, is in the public repo https://github.com/nattyc/coleman-christmas-cookies.
+
+**Updating it:** commit and push to `main` from this `website/` folder. The workflow in `.github/workflows/pages.yml` builds the site and publishes it, usually within a minute or two.
+
+```bash
+git add -A && git commit -m "Update recipes" && git push
+```
+
+`dist/` isn't committed, because GitHub builds it. `public/img/` is committed, so GitHub never has to remake the photos. If you change a photo, run `npm run images` locally before you push.
+
+**Other hosts work too.** All links are relative.
+
+- **Netlify Drop:** run `npm run build`, then drag `dist/` onto https://app.netlify.com/drop.
+- **Netlify or Cloudflare Pages with git:**
   - Build command: `npm run build`
   - Output directory: `dist`
-  - Root directory: `website`
-- **GitHub Pages:** publish the contents of `dist/`, for example with an Actions workflow that runs `npm ci && npm run build` and uploads `dist/`.
 
 `404.html` needs absolute links. They default to the domain root. For a sub-folder, build with `SITE_BASE=/folder/ npm run build`. The GitHub workflow already does this.
+
+**Taking it down:** in the repo, go to Settings → Pages, or delete the repo.
 
 ### Offline caching after an update
 
