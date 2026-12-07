@@ -197,7 +197,7 @@ function backCover(prefix) {
     <div class="bc-colophon">
       <p class="label">${esc(SITE)}</p>
       <p class="label">${esc(zine.kicker)}</p>
-      <p class="bc-small">Seventeen recipes, printed in one green ink on green paper. Made for the family.</p>
+      <p class="bc-small">Seventeen recipes, five frantic days, one magic holiday. Made for the family.</p>
       <p class="bc-small"><a href="${prefix}index.html#contents">Contents</a> · <a href="${prefix}index.html">Cover</a></p>
     </div>
   </div>
@@ -443,7 +443,7 @@ for (const r of recipes) {
   if (r.album) precache.add(imgUrl(r.album.image, '', 1));
   if (r.card) precache.add(imgUrl(r.card.image, '', 1));
 }
-const version = hash(css + js + JSON.stringify([...precache]) + read('content/recipes.json') + read('content/zine.json'));
+const version = hash(css + js + JSON.stringify([...precache]) + read('content/recipes.json') + read('content/zine.json') + read('scripts/build.mjs'));
 fs.writeFileSync(path.join(DIST, 'sw.js'),
   read('src/sw.js').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify([...precache])));
 
