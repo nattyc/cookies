@@ -112,15 +112,15 @@ function cardSvg() {
   const shift = Q * k * 0.55;                 // pull the code up into its own quiet zone
   const codeBottom = top - shift + codePx - Q * k; // visible bottom edge of the dots
   const scanY = codeBottom + 118;
-  const urlY = scanY + 72;
-  const H = urlY + 74;
+  const urlY = scanY + 88;
+  const H = urlY + 78;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
 <rect width="${W}" height="${H}" rx="36" fill="${PAPER}"/>
 <rect x="18" y="18" width="${W - 36}" height="${H - 36}" rx="24" fill="none" stroke="${INK}" stroke-width="3"/>
 ${text('COLEMAN CHRISTMAS COOKIES', jost, 30, W / 2, 96, { tracking: 6.5 })}
 <g transform="translate(${pad} ${top - shift}) scale(${k})">${codeMarkup()}</g>
 ${text('Scan for the recipes', bodoniItalic, 64, W / 2, scanY)}
-${text('NATTYC.GITHUB.IO/COOKIES', jost, 24, W / 2, urlY, { tracking: 5 })}
+${text('NATTYC.GITHUB.IO/COOKIES', jost, 36, W / 2, urlY, { tracking: 6 })}
 </svg>`;
 }
 
