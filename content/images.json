@@ -1,0 +1,261 @@
+{
+ "brownies": {
+  "file": "brownies.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   640,
+   1000,
+   1500,
+   2000
+  ],
+  "ext": "webp"
+ },
+ "mom-and-dad-kitchen": {
+  "file": "mom and dad kitchen.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "shopping-list": {
+  "file": "shopping list.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "natty-oven": {
+  "file": "natty oven.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "cracks": {
+  "file": "cracks.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   640,
+   1000,
+   1500,
+   2000
+  ],
+  "ext": "webp"
+ },
+ "mom-and-dad-living-room": {
+  "file": "mom and dad living room.png",
+  "width": 3648,
+  "height": 2736,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "family-dinner": {
+  "file": "family dinner.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "coleman-ogs": {
+  "file": "coleman ogs.png",
+  "width": 3648,
+  "height": 3468,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "pb-blossoms": {
+  "file": "pb blossoms.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   640,
+   1000,
+   1500,
+   2000
+  ],
+  "ext": "webp"
+ },
+ "shortbread": {
+  "file": "shortbread.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   640,
+   1000,
+   1500,
+   2000
+  ],
+  "ext": "webp"
+ },
+ "doggies": {
+  "file": "doggies.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "gingerbread-prep": {
+  "file": "gingerbread prep.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   640,
+   1000,
+   1500,
+   2000
+  ],
+  "ext": "webp"
+ },
+ "lizzie-gingerbead": {
+  "file": "lizzie gingerbead.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ext": "webp"
+ },
+ "maja-gingerbread": {
+  "file": "maja gingerbread.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ext": "webp"
+ },
+ "emmett": {
+  "file": "emmett.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ext": "webp"
+ },
+ "family-dinner-2": {
+  "file": "family dinner 2.png",
+  "width": 3648,
+  "height": 2736,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "dscf0110": {
+  "file": "DSCF0110.jpg",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "cranberry-stars": {
+  "file": "cranberry stars.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   640,
+   1000,
+   1500,
+   2000
+  ],
+  "ext": "webp"
+ },
+ "cranberry-stars-recipe": {
+  "file": "cranberry stars recipe.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ext": "webp"
+ },
+ "tacia-cookies": {
+  "file": "tacia cookies.png",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "ext": "webp"
+ },
+ "egg-nog": {
+  "file": "egg nog.jpg",
+  "width": 3648,
+  "height": 4864,
+  "widths": [
+   640,
+   1000,
+   1500,
+   2000
+  ],
+  "ext": "webp"
+ },
+ "cover-cookies": {
+  "file": "cover cookies.png",
+  "width": 4000,
+  "height": 4000,
+  "widths": [
+   800,
+   1300,
+   2000
+  ],
+  "ext": "png"
+ }
+}

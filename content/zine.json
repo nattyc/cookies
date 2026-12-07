@@ -1,0 +1,95 @@
+{
+  "title": "Coleman Christmas Cookies",
+  "kicker": "Recipes • Christmas 2026",
+  "signoff": "Love, Natty + Tacia",
+  "cover": { "image": "cover cookies.png", "alt": "A tray crowded with Christmas cookies: smiling gingerbread people, chocolate chip cookies and jam-filled stars, printed as a green halftone." },
+
+  "order": [
+    {
+      "title": "Sebastian’s Remarkably Wonderful Brownies",
+      "photos": [{ "image": "brownies.png", "alt": "Brownies cut into squares on parchment, crackly tops and crumbs." }]
+    },
+    {
+      "title": "Brown Sugar Pecan Pie Brownies",
+      "album": { "image": "mom and dad kitchen.png", "caption": "Mom and Dad in the kitchen", "alt": "Mom and Dad cooking side by side at the stove." }
+    },
+    {
+      "title": "Chewy Molasses-Spice Cookies",
+      "album": { "image": "shopping list.png", "caption": "Nana’s shopping list", "alt": "A handwritten list headed Cookies: choc cracks, ginger cookies, shortbread, cranberry cookies, gingerbread men, choc brownies, pecan bars, cranberry stars, then sugar, flour, brown sugar, dried cranberries, lemons and pecans." }
+    },
+    {
+      "title": "Miso Chocolate Chip Cookies",
+      "album": { "image": "natty oven.png", "caption": "Natty at the oven", "alt": "Natty in the kitchen by the range." }
+    },
+    {
+      "title": "Maida Heatter’s Chocolate Cracks",
+      "photos": [{ "image": "cracks.png", "alt": "Chocolate crackle cookies dusted in powdered sugar on a baking sheet." }]
+    },
+    {
+      "title": "Spiced Pecan Squares",
+      "album": { "image": "mom and dad living room.png", "caption": "Mom and Dad in the living room", "alt": "Mom and Dad sitting together in the living room." }
+    },
+    {
+      "title": "Lemon Sugar Cookies",
+      "album": { "image": "family dinner.png", "caption": "Christmas dinner", "alt": "The family around the dinner table in paper crowns, smiling at the camera." }
+    },
+    {
+      "title": "Linzer Cookies",
+      "album": { "image": "coleman ogs.png", "caption": "The Coleman OGs", "alt": "An old family portrait: parents, three kids and a little white dog in front of a grandfather clock." }
+    },
+    {
+      "title": "Peanut Butter Blossoms",
+      "photos": [{ "image": "pb blossoms.png", "alt": "Peanut butter cookies with chocolate kisses pressed into the centers, numbered in pen on the parchment." }]
+    },
+    {
+      "title": "Tartine Bakery Shortbread (No Almond)",
+      "photos": [{ "image": "shortbread.png", "alt": "Bars of shortbread cooling on a wire rack beside a knife." }]
+    },
+    {
+      "title": "Ted Lasso Shortbread Cookies",
+      "album": { "image": "doggies.png", "caption": "The doggies, waiting for crumbs", "alt": "Two white terriers on the kitchen floor looking up hopefully." }
+    },
+    {
+      "title": "Gingerbread Boys & Girls",
+      "photos": [
+        { "image": "gingerbread prep.png", "alt": "Gingerbread dough rolled out with cutters, and cut boys and girls lined up on a baking sheet." },
+        { "image": "lizzie gingerbead.png", "alt": "Lizzie piping icing onto gingerbread people.", "caption": "Lizzie" },
+        { "image": "maja gingerbread.png", "alt": "Maja decorating gingerbread at the counter.", "caption": "Maja" },
+        { "image": "emmett.png", "alt": "Emmett grinning and holding up a gingerbread man.", "caption": "Emmett" }
+      ]
+    },
+    {
+      "title": "Sour Cream Cranberry Bars",
+      "album": { "image": "family dinner 2.png", "caption": "Christmas dinner, round two", "alt": "The family at the table in paper crowns, the hutch of plates behind them." }
+    },
+    {
+      "title": "Cranberry Streusel Bars",
+      "album": { "image": "DSCF0110.jpg", "caption": "Notes from baking day", "alt": "Handwritten baking notes for cranberry streusel bars, brownies and Ted Lasso bars beside a plate of butter." }
+    },
+    {
+      "title": "Cranberry Stars",
+      "photos": [
+        { "image": "cranberry stars.png", "alt": "Round cookies with star cut-outs showing cranberry filling, on a baking sheet." },
+        { "image": "cranberry stars recipe.png", "alt": "The original newspaper clipping for The Best Cranberry Stars, with handwritten notes.", "caption": "The original clipping" }
+      ]
+    },
+    {
+      "title": "Sugar Cookies & Royal Icing",
+      "album": { "image": "tacia cookies.png", "caption": "Tacia and the cookie tray", "alt": "Tacia holding a big tray of decorated Christmas cookies." }
+    },
+    {
+      "title": "Eggnog",
+      "card": { "image": "egg nog.jpg", "alt": "A handwritten eggnog recipe card." },
+      "transcription": {
+        "sections": [
+          { "head": "Ingredients", "items": ["1 dozen eggs, separated", "½ c sugar, divided into two ¼ cups", "1 qt"] }
+        ],
+        "steps": [
+          { "lead": "Whites:", "text": "Run mixer on egg whites until very fluffy. Add sugar. Put in punch bowl." },
+          { "lead": "Yolks:", "text": "Run mixer on egg yolks until ribbons. Add sugar. Pour over egg whites." },
+          { "lead": "Finish:", "text": "Add to mixture: 1 qt." }
+        ]
+      }
+    }
+  ]
+}
