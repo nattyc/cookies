@@ -137,7 +137,7 @@ for (const [from, to] of FONTS) fs.copyFileSync(path.join(ROOT, 'node_modules', 
 
 // ---------------------------------------------------------------- layout
 const SITE = zine.title;
-// Where the site lives on its domain; only the 404 page needs it (e.g. SITE_BASE=/coleman-christmas-cookies/ on GitHub Pages).
+// Where the site lives on its domain; only the 404 page needs it (e.g. SITE_BASE=/cookies/ on GitHub Pages).
 const BASE = (process.env.SITE_BASE || '/').replace(/\/?$/, '/');
 const ICONS = {
   arrowL: '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg>',

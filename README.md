@@ -20,6 +20,7 @@ Other commands:
 | --- | --- |
 | `npm run build` | Rebuilds `dist/` from `content/` and `src/` (takes about a second) |
 | `npm run serve` | Serves the existing `dist/` on port 4173 (`PORT=8080 npm run serve` for another port) |
+| `npm run qr` | Remakes the QR codes in `qr/` and checks each one scans |
 | `npm run images` | Makes web copies of the photos from `../images/` into `public/img/`. Only missing ones are made. Add `-- --force` to remake all of them. |
 
 You only need `npm run images` again if a photo changes or a new one is added. The generated images are already in `public/img/`.
@@ -73,11 +74,25 @@ website/
   - **Jost** for the small tracked labels, in place of Campton.
 - **Fractions** (½, ⅓ …) are built as stacked fractions, because the web versions of the fonts leave some of them out.
 
+## QR code
+
+The `qr/` folder has a QR code for https://nattyc.github.io/cookies/, drawn in the zine style: halftone dots in the green ink with a cranberry-star cookie in the middle.
+
+| File | What it's for |
+| --- | --- |
+| `cookies-qr-card.png` / `.svg` | Card with "Scan for the recipes" and the address, for sharing or printing |
+| `cookies-qr.png` / `.svg` | Just the code, on the paper colour |
+| `cookies-qr-transparent.png` / `.svg` | Just the code with no background, for placing on the printed zine |
+
+- The SVGs have their text converted to outlines, so they open anywhere, including Illustrator, without needing the fonts.
+- The code uses the highest level of error correction, so the cookie in the middle doesn't stop it scanning. `npm run qr` remakes the files and decodes each one to check it, including at 160px.
+- When printing, keep the code at least about 2 cm (¾ in) wide.
+
 ## Deploy
 
-**Live:** https://nattyc.github.io/coleman-christmas-cookies/
+**Live:** https://nattyc.github.io/cookies/
 
-The site is public to anyone with the link. The source, including the photos, is in the public repo https://github.com/nattyc/coleman-christmas-cookies.
+The site is public to anyone with the link. The source, including the photos, is in the public repo https://github.com/nattyc/cookies.
 
 **Updating it:** commit and push to `main` from this `website/` folder. The workflow in `.github/workflows/pages.yml` builds the site and publishes it, usually within a minute or two.
 
